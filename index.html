@@ -34,7 +34,7 @@
 
             <div class="nav-icons">
                 <a href="#shop" title="Shopping">🛍️</a>
-                <a href="#contact" title="Account">👤</a>
+               <a href="#login-panel" title="My Account">👤</a>
             </div>
         </nav>
     </header>
@@ -421,6 +421,173 @@
         </div>
 
     </footer>
+
+<!-- ================= ACCOUNT LOGIN ================= -->
+
+<div class="account-modal" id="login-panel">
+
+    <div class="account-box">
+
+        <a href="#home" class="close-account">✕</a>
+
+        <div class="account-logo">NUTRI<span>BITE.</span></div>
+
+        <p class="account-tagline">WELCOME BACK!</p>
+
+        <h2>Login to Your Account</h2>
+
+        <p class="account-description">
+            Welcome back! Please enter your details.
+        </p>
+
+        <form class="account-form">
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" placeholder="Enter your password" required>
+
+            <a href="#address-panel" class="account-btn">
+                LOGIN →
+            </a>
+
+        </form>
+
+        <p class="account-switch">
+            Don't have an account?
+            <a href="#register-panel">Create Account</a>
+        </p>
+
+    </div>
+</div>
+
+
+<!-- ================= CREATE ACCOUNT ================= -->
+
+<div class="account-modal" id="register-panel">
+
+    <div class="account-box">
+
+        <a href="#home" class="close-account">✕</a>
+
+        <div class="account-logo">NUTRI<span>BITE.</span></div>
+
+        <p class="account-tagline">JOIN THE HEALTHY CLUB</p>
+
+        <h2>Create Your Account</h2>
+
+        <p class="account-description">
+            Sign up and start your healthy journey with us.
+        </p>
+
+        <form class="account-form">
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Mobile Number</label>
+            <input type="tel" placeholder="Enter your mobile number" required>
+
+            <label>Create Password</label>
+            <input type="password" placeholder="Create a password" required>
+
+            <label>Confirm Password</label>
+            <input type="password" placeholder="Confirm your password" required>
+
+            <a href="#address-panel" class="account-btn">
+                CREATE ACCOUNT →
+            </a>
+
+        </form>
+
+        <p class="account-switch">
+            Already have an account?
+            <a href="#login-panel">Login Here</a>
+        </p>
+
+    </div>
+</div>
+
+
+<!-- ================= DELIVERY ADDRESS ================= -->
+
+<div class="account-modal" id="address-panel">
+
+    <div class="account-box address-box">
+
+        <a href="#home" class="close-account">✕</a>
+
+        <div class="account-logo">NUTRI<span>BITE.</span></div>
+
+        <p class="account-tagline">ALMOST THERE!</p>
+
+        <h2>Delivery Address</h2>
+
+        <p class="account-description">
+            Where should we deliver your healthy goodies?
+        </p>
+
+        <form class="account-form">
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Mobile Number</label>
+            <input type="tel" placeholder="Enter mobile number" required>
+
+            <label>House / Flat Number</label>
+            <input type="text" placeholder="House or flat number" required>
+
+            <label>Street / Area</label>
+            <input type="text" placeholder="Enter street or area" required>
+
+            <div class="address-row">
+
+                <div>
+                    <label>City</label>
+                    <input type="text" placeholder="City" required>
+                </div>
+
+                <div>
+                    <label>PIN Code</label>
+                    <input type="text" placeholder="PIN Code" required>
+                </div>
+
+            </div>
+
+            <label>State</label>
+            <input type="text" placeholder="Enter your state" required>
+
+            <label>Landmark (Optional)</label>
+            <input type="text" placeholder="Nearby landmark">
+
+            <label>Address Type</label>
+
+            <div class="address-options">
+                <label>
+                    <input type="radio" name="addressType" value="Home">
+                    Home
+                </label>
+
+                <label>
+                    <input type="radio" name="addressType" value="Work">
+                    Work
+                </label>
+            </div>
+
+            <a href="#shop" class="account-btn">
+                SAVE ADDRESS & CONTINUE →
+            </a>
+
+        </form>
+
+    </div>
+</div>
+
 
 </body>
 
